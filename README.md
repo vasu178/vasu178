@@ -1,5 +1,5 @@
 # 💫 About Me:
-HI ! ,I am Vasu Sharma<br>- 🔍 Passionate about solving real-world problems using data and technology.<br>- 📈 Enjoy designing data pipelines, dashboards, and analytical solutions that drive insights.<br>- ⚙️ Experienced in working with databases, APIs, and backend integrations.<br>- 💡 Interested in Data Analytics, Business Intelligence, and Software Development.<br>- 🧠 Constantly improving my problem-solving skills through Data Structures & Algorithms.<br>- 🚀 Always learning new tools and technologies to build scalable and efficient solutions.
+HI!, I am Vasu Sharma<br>- 🔍 Passionate about solving real-world problems using data and technology.<br>- 📈 Enjoy designing data pipelines, dashboards, and analytical solutions that drive insights.<br>- ⚙️ Experienced in working with databases, APIs, and backend integrations.<br>- 💡 Interested in Data Analytics, Business Intelligence, and Software Development.<br>- 🧠 Constantly improving my problem-solving skills through Data Structures & Algorithms.<br>- 🚀 Always learning new tools and technologies to build scalable and efficient solutions.
 
 
 ## 🌐 Socials:
@@ -12,6 +12,9 @@ HI ! ,I am Vasu Sharma<br>- 🔍 Passionate about solving real-world problems us
 ![](https://streak-stats.demolab.com/?user=vasu178&theme=dracula&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=vasu178&theme=dracula&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
+# 🧩 LeetCode Stats
+
+![LeetCode Stats](https://leetcard.jacoblin.cool/vasush17?theme=dark)
 ---
 [![](https://komarev.com/ghpvc/?username=vasu178&icon=0&color=0)](https://visitcount.itsvg.in)
 
