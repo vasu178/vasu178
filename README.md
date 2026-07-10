@@ -1,5 +1,5 @@
-# 💫 About Me:
-HI!, I am Vasu Sharma<br>- 🔍 Passionate about solving real-world problems using data and technology.<br>- 📈 Enjoy designing data pipelines, dashboards, and analytical solutions that drive insights.<br>- ⚙️ Experienced in working with databases, APIs, and backend integrations.<br>- 💡 Interested in Data Analytics, Business Intelligence, and Software Development.<br>- 🧠 Constantly improving my problem-solving skills through Data Structures & Algorithms.<br>- 🚀 Always learning new tools and technologies to build scalable and efficient solutions.
+# 💫Hi, I am Vasu Sharma
+<br>- 🔍 Passionate about solving real-world problems using data and technology.<br>- 📈 Enjoy designing data pipelines, dashboards, and analytical solutions that drive insights.<br>- ⚙️ Experienced in working with databases, APIs, and backend integrations.<br>- 💡 Interested in Data Analytics, Business Intelligence, and Software Development.<br>- 🧠 Constantly improving my problem-solving skills through Data Structures & Algorithms.<br>- 🚀 Always learning new tools and technologies to build scalable and efficient solutions.
 
 
 ## 🌐 Socials:
